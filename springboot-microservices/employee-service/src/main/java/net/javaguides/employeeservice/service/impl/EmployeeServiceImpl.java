@@ -89,6 +89,9 @@ public class EmployeeServiceImpl implements EmployeeService {
 
 
     public List<Employee> getAllEmployees() {
+
+        System.out.println("getAllEmployees");
+
         return employeeRepository.findAll();
     }
 }
