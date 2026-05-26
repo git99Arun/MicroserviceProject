@@ -14,6 +14,7 @@ import org.springframework.web.bind.annotation.*;
 @AllArgsConstructor
 public class DepartmentController {
 
+   @Autowired
     private DepartmentService departmentService;
     @Autowired
    private DepartmentServiceImpl departmentServiceImpl;
